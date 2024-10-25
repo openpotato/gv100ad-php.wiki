@@ -4,7 +4,7 @@ This PHP library is able to parse GV100AD files and make their content easily ac
 
 ## Installation
 
-**gv100ad-php** is available on [Packagist](https://packagist.org/), and installation via [Composer](https://getcomposer.org/) is the recommended way to install.
+**gv100ad-php** is available on [Packagist](https://packagist.org/packages/openpotato/gv100ad-php), and installation via [Composer](https://getcomposer.org/) is the recommended way to install.
 
 **Option 1:**
 
